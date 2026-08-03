@@ -1,4 +1,4 @@
-## Havlena-Odeh & Campbell Material Balance Plotter
+## Havlena-Odeh & Campbell Material Balance Plotter.
 
 ## Overview
 This Python project automates the calculation and visualization of the Material Balance Equation (MBE) for reservoir engineering. It processes historical reservoir production and PVT data to mathematically derive the Original Oil In Place (OOIP, $N$) and gas-cap size ($m$). Furthermore, it features an automated diagnostic engine that uses regression analysis to match field data against theoretical type-curves, eliminating the need for arbitrary drive-mechanism assumptions.
